@@ -1,0 +1,707 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* start header */
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 150px;
+}
+
+header h1{
+    color: #9e9e9e;
+    cursor: pointer;
+}
+
+header .nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-right: 150px;
+}
+
+header .nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+    padding: 8px 20px;
+}
+
+header svg{
+    display: none;
+}
+
+header .nav a:hover, .active{
+    background-color: #F2F2F2;
+}
+/* end header */
+
+/* start about */
+.about{
+    width: 100%;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.about .img{
+    width: 50%;
+    height: 80vh;
+    background: url(./images/priscilla-du-preez-XkKCui44iM0-unsplash.jpg) no-repeat;
+    background-size: cover;
+}
+
+.about .container{
+    margin-left: 50px;
+    width: 40%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.about .container .forward h1{
+    font-size: 65px;
+    width: 80%;
+}
+
+.about .container .forward{
+    height: 55vh;
+    margin-top: 40px;
+}
+
+.about .container .forward p{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Lato", sans-serif;
+    margin-top: 20px;
+    width: 90%;
+    line-height: 1.8;
+}
+
+.about .container .forward .team-btn{
+    margin-top: 50px;
+}
+
+.about .container .forward a{
+    font-size: 14px;
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+    background-color: #A79770;
+    padding: 12px 30px;
+    border-radius: 25px;
+}
+
+.about .container .forward a:hover{
+    background-color: #988965;
+}
+/* end about */
+
+/* start our-team */
+.our-team{
+    background-color: #F2F2F2;
+    width: 100%;
+    height: 170vh;
+}
+
+.our-team h1{
+    font-size: 60px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.our-team .cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 60px auto;
+}
+
+.our-team .cards .card{
+    position: relative;
+    height: 500px;
+    width: 27%;
+    
+}
+
+.our-team .cards .card .img-1{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/portrait-woman-taking-photo-with-device-world-photography-day_23-2151704486.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+.our-team .cards .card .img-2{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/side-view-adventurous-man-bivoua.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+.our-team .cards .card .img-3{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/close-up-handsome-man-smiling.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+.our-team .cards .card .img-4{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/close-up-man-smiling-nature_23-2.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+.our-team .cards .card .img-5{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/photographer-man-smiling-while-h.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+
+.our-team .cards .card .img-6{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/front-view-man-posing-outdoors_2.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+.our-team .cards .card .card-container{
+    position: absolute;
+    bottom: 50px;
+    left: 30px;
+    color: white;
+}
+
+.our-team .cards .card .card-container h2{
+    font-size: 23px;
+    text-transform: uppercase;
+    font-weight: 900;
+    font-family: "Lato", sans-serif;
+    line-height: 2;
+}
+
+.our-team .cards .card .card-container p{
+    font-size: 17px;
+    font-weight: 300;
+    font-family: "Lato", sans-serif;
+    line-height: 1.8;
+    width: 95%;
+}
+
+.our-team .cards .card .card-container .icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.our-team .cards .card .card-container .icon a{
+    color: white;
+}
+/* end our-team */
+
+/* start contact-us */
+.contact-us{
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+}
+
+.contact-us .image{
+    width: 100%;
+    height: 90vh;
+    position: absolute;
+    background-image: linear-gradient(0deg, #00000066, #00000066),
+     url(./images/gfgfggfggg-min.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 30%;
+    background-size: cover;
+    z-index: -1;
+}
+
+.contact-us .contact-us-text{
+    width: 50%;
+    height: 60vh;
+    margin-top: 30px;
+}
+
+.contact-us .contact-us-text .text{
+    width: 70%;
+    height: 90%;
+    margin-left: auto;
+    margin-top: 30px;
+    color: #F9FCFF;
+}
+
+.contact-us .contact-us-text .text h1{
+    font-size: 65px;
+}
+
+.contact-us .contact-us-text .text p{
+    font-size: 21px;
+    font-family: "Lato", sans-serif;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+.contact-us .contact-us-text .text .btn-contact{
+    margin-top: 30px;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+    letter-spacing: 1px;
+    font-weight: 500;
+    color: white;
+    border: 2px solid white;
+    border-radius: 25px;
+    background-color: transparent;
+    padding: 10px 35px;
+}
+
+.contact-us .contact-us-text .text .btn-contact:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.contact-us .form{
+    width: 50%;
+    height: 60vh;
+    margin-top: 70px;
+    
+}
+
+.contact-us .form .inputs{
+    width: 70%;
+    height: 90%;
+    margin-top: 30px;
+    margin-left: 20px;
+    color: #F9FCFF;
+}
+
+.contact-us .form .inputs .user-details{
+    position: relative;
+    width: 80%;
+    height: 100%;
+}
+
+.contact-us .form .inputs .user-details label{
+    display: block;
+    margin: 2px 0;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Lato", sans-serif;
+}
+
+.contact-us .form .inputs .user-details .e input{
+    width: 200px;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 17px;
+}
+
+.contact-us .form .inputs .user-details .n{
+    position: absolute;
+    right: 0;
+    top: -2px;
+}
+
+.contact-us .form .inputs .user-details .n input{
+    width: 200px;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 17px;
+}
+
+.contact-us .form .inputs .user-details .a input{
+    width: 100%;
+    height: 50px;
+    padding-left: 10px;
+    font-size: 17px;
+}
+
+.contact-us .form .inputs .user-details .a{
+    margin-top: 40px;
+}
+
+.contact-us .form .inputs .user-details .m textarea{
+    width: 100%;
+    height: 130px;
+    font-size: 20px;
+}
+
+.contact-us .form .inputs .user-details .m {
+    margin-top: 40px;
+}
+
+.contact-us .form .inputs .user-details .btn-form{
+    margin-top: 20px;
+}
+
+.contact-us .form .inputs .user-details .btn-form input{
+    font-size: 17px;
+    font-weight: 600;
+    font-family: "Lato", sans-serif;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background-color: #A79770;
+    border: none;
+    border-radius: 20px;
+    width: 100%;
+    height: 40px;
+}
+
+.contact-us .form .inputs .user-details .btn-form input:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+/* end contact-us */
+
+/* responsive = 0 : 767px */
+@media (min-width:0px) and (max-width:767px) {
+    header{
+        padding-left: 50px;
+    }
+
+    header .nav {
+        display: none;
+    }
+
+    header svg{
+        display: block;
+        margin-right: 0px;
+
+    }
+
+    .about{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about .img{
+        width: 100%;
+        height: 80vh;
+    }
+
+    .about .container{
+        width: 90%;
+        height: 70vh;
+    }
+
+    .about .container .forward{
+        margin-bottom: 60px;
+    }
+
+    .about .container .forward h1{
+        font-size: 40px;
+        width: 100%;
+    }
+
+    .about .container .forward p{
+        font-size: 18px;
+        width: 100%;
+    }
+
+    .our-team{
+        height: 480vh;
+    }
+
+    .our-team h1{
+        font-size: 36px;
+        font-weight: 700;
+    }
+
+    .our-team .cards .card{
+        width: 100%;
+    }
+
+    .our-team .cards .card .card-container{
+        bottom: 27px;
+    }
+
+    .our-team .cards .card .card-container .icon a svg{
+        width: 30px;
+        height: 30px;
+    }
+
+    .contact-us{
+        height: 185vh;
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        align-items: center;
+        
+    }
+
+    .contact-us .image{
+        height: 185vh;
+    }
+
+    .contact-us .contact-us-text{
+        width: 100%;
+    }
+
+    .contact-us .contact-us-text .text{
+        margin: 0 30px;
+    }
+
+    .contact-us .contact-us-text .text h1{
+        font-size: 40px;
+    }
+
+    .contact-us .contact-us-text .text p{
+        font-size: 19px;
+    }
+
+    .contact-us .form{
+        height: 80vh;
+        width: 100%;
+    }
+
+    .contact-us .form .inputs .user-details{
+        width: 90%;
+    }
+
+    .contact-us .form .inputs{
+        width: 100%;
+    }
+
+    .contact-us .form .inputs .user-details .e input{
+        width: 100%;
+    }
+
+    .contact-us .form .inputs .user-details .n{
+        position: unset;
+        margin-top: 30px;
+    }
+
+    .contact-us .form .inputs .user-details .n input{
+        width: 100%;
+        
+    }
+}
+
+
+/* responsive = 768px : 992px */
+@media (min-width:768px) and (max-width:992px) {
+    header{
+        padding-left: 50px;
+    }
+
+    header .nav {
+        display: none;
+    }
+
+    header svg{
+        display: block;
+        margin-right: 50px;
+    }
+    .about{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about .img{
+        width: 100%;
+        height: 80vh;
+    }
+
+    .about .container{
+        width: 90%;
+        height: 65vh;
+    }
+
+    .about .container .forward h1{
+        font-size: 50px;
+    }
+
+    .about .container .forward p{
+        font-size: 18px;
+    }
+
+    .our-team{
+        height: 255vh;
+    }
+
+    .our-team .cards .card{
+        width: 47%;
+    }
+
+    .contact-us .contact-us-text{
+        width: 50%;
+        margin-top: 0;
+        margin-bottom: 70px;
+    }
+
+    .contact-us .contact-us-text .text{
+        margin-top: 0;
+        margin-left: 40px;
+    }
+
+    .contact-us .contact-us-text .text h1{
+        font-size: 50px;
+    }
+
+    .contact-us .contact-us-text .text p{
+        font-size: 19px;
+    }
+
+    .contact-us .form{
+        margin-top: 0;
+        margin-bottom: 70px;
+    }
+
+    .contact-us .form .inputs .user-details{
+        width: 85%;
+    }
+
+    .contact-us .form .inputs{
+        width: 100%;
+    }
+
+    .contact-us .form .inputs .user-details .e input{
+        width: 150px;
+    }
+
+    .contact-us .form .inputs .user-details .n input{
+        width: 150px;
+        
+    }
+}
+
+
+/* responsive = 993px : 1439px */
+@media (min-width:993px) and (max-width:1439px) {
+    header{
+        padding-left: 100px;
+    }
+
+    header .nav{
+        margin-right: 50px;
+        gap: 5px;
+    }
+
+    .about .container .forward{
+        width: 100%;
+        height: 70vh;
+        margin-top: 80px;
+    }
+
+    .about .container .forward h1{
+        width: 100%;
+        font-size: 50px;
+    }
+
+    .about .container .forward p{
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .our-team{
+        height: 180vh;
+    }
+
+    .our-team .cards{
+        width: 95%;
+    }
+
+    .our-team .cards .card{
+        width: 30%;
+    }
+
+    .our-team .cards .card .card-container{
+        bottom: 30px;
+    }
+
+    .contact-us .contact-us-text{
+        width: 48%;
+        margin-top: 0;
+        
+    }
+
+    .contact-us .contact-us-text .text{
+        margin-top: 0;
+        margin-left: 90px;
+    }
+
+    .contact-us .contact-us-text .text h1{
+        font-size: 50px;
+    }
+
+    .contact-us .contact-us-text .text p{
+        font-size: 20px;
+    }
+
+    .contact-us .form{
+        width: 48%;
+        margin-top: 0;
+        margin-bottom: 70px;
+    }
+
+    .contact-us .form .inputs .user-details{
+        width: 65%;
+        margin-left: 80px;
+    }
+
+    .contact-us .form .inputs{
+        width: 100%;
+    }
+
+    .contact-us .form .inputs .user-details .e input{
+        width: 150px;
+    }
+
+    .contact-us .form .inputs .user-details .n input{
+        width: 150px;
+    }
+}
